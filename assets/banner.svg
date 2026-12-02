@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280" role="img" aria-label="Awesome Workforce Management (WFM) Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="barGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="barGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.08" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="280" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Background Shift/Schedule Bars (behind text) -->
+  <g opacity="0.75">
+    <rect x="60" y="38" width="240" height="14" rx="7" fill="url(#barGrad1)">
+      <animate attributeName="x" values="60;110;60" dur="9s" repeatCount="indefinite" />
+    </rect>
+    <rect x="860" y="46" width="260" height="14" rx="7" fill="url(#barGrad2)">
+      <animate attributeName="x" values="860;810;860" dur="11s" repeatCount="indefinite" />
+    </rect>
+    <rect x="120" y="224" width="280" height="14" rx="7" fill="url(#barGrad2)">
+      <animate attributeName="x" values="120;170;120" dur="10s" repeatCount="indefinite" />
+    </rect>
+    <rect x="780" y="216" width="300" height="14" rx="7" fill="url(#barGrad1)">
+      <animate attributeName="x" values="780;730;780" dur="8s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Animated Accent Line -->
+  <rect x="350" y="192" width="500" height="3" rx="1.5" fill="url(#accentGrad)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="4s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Foreground Title & Subtitle (always on top, never occluded) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="122" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Workforce Management (WFM)
+    </text>
+    <text x="600" y="166" font-size="20" font-weight="500" fill="#cbd5e1">
+      Curated List of SaaS Platforms &amp; Open-Source GitHub Projects
+    </text>
+    <text x="600" y="232" font-size="14" font-weight="500" fill="#94a3b8" letter-spacing="0.5">
+      Labor Scheduling  •  Time &amp; Attendance  •  Demand Forecasting  •  Compliance
+    </text>
+  </g>
+</svg>
