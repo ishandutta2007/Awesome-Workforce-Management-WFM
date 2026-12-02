@@ -109,31 +109,31 @@ Thank you for visiting and exploring **Awesome-Workforce-Management-WFM**! If yo
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
   Open-source scheduling infrastructure for teams and enterprises; supports round-robin routing, collective availability, calendar sync, and self-hosting.
 
-- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   Modern open-source time tracker built for teams and freelancers with projects, tasks, billable rates, reporting, and clean self-hosted deployment.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Comprehensive open-source HRMS with employee lifecycle, attendance, shift management, payroll, and leave tracking; strong foundation for custom WFM logic.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Mature open-source time tracking with project/customer attribution, multi-user permissions, reporting, and invoicing for teams needing timesheets without full WFM complexity.
 
-- **[Timefold Solver](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
+- **[Timefold Solver](https://github.com/TimefoldAI/timefold-solver)** [![GitHub_Stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
   Open-source AI constraint solver (OptaPlanner evolution) applicable to shift rostering, employee scheduling, and capacity optimization.
 
-- **[Traggo](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+- **[Traggo](https://github.com/traggo/server)** [![GitHub_Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
   Tag-based, self-hosted time tracking server without rigid project hierarchies—ideal for flexible team activity and attendance logging.
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   Comprehensive open-source HRMS (LGPL-2.1) with attendance and time tracking, biometric integration, leave management, project timesheets, payroll, and Docker deployment.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Established open-source HRM with attendance tracking, leave management, and employee self-service; Community edition available for self-hosting.
 
-- **[covrd](https://github.com/JoshDoesIT/covrd)** [![GitHub stars](https://img.shields.io/github/stars/JoshDoesIT/covrd?style=social&color=white)](https://github.com/JoshDoesIT/covrd/stargazers)  
+- **[covrd](https://github.com/JoshDoesIT/covrd)** [![GitHub_Stars](https://img.shields.io/github/stars/JoshDoesIT/covrd?style=social&color=white)](https://github.com/JoshDoesIT/covrd/stargazers)  
   Privacy-first, client-side-only auto-scheduling web app using a CSP solver with fairness balancing, coverage heatmaps, and JSON/CSV export—all data stays in the browser.
 
 **🧩 Frameworks for building custom systems**: Combine **Horilla HRMS** or **Frappe HRMS** as the employee data and attendance foundation, **covrd** for privacy-preserving auto-scheduling in browser-based deployments, and **Timefold Solver** if you need constraint-based optimization for complex rostering rules. For time tracking and payroll-adjacent workflows, **solidtime** and **Kimai** provide mature, self-hostable timesheet backends.
